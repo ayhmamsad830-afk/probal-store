@@ -176,7 +176,7 @@
     for(let i=0;i<5;i++){
       const title=t("skills.items."+i+".title");
       const text=t("skills.items."+i+".text");
-      html+='<a class="category-card" href="about.html"><div class="category-image"></div><span class="category-index">'+escapeHtml(t("skills.items."+i+".icon"))+'</span><div class="category-copy"><h3>'+escapeHtml(title)+'</h3><span>'+escapeHtml(text)+'</span></div></a>';
+      html+='<a class="skill-card" href="about.html"><div class="skill-image"></div><span class="skill-index">'+escapeHtml(t("skills.items."+i+".icon"))+'</span><div class="skill-copy"><h3>'+escapeHtml(title)+'</h3><span>'+escapeHtml(text)+'</span></div></a>';
     }
     html+='</div></section>';
     return html;
